@@ -38,7 +38,7 @@ const Navbar = () => {
       </div>
 
       <div className="flex w-[600px] justify-end items-center">
-        hello
+        Temp
       </div>
 
 
